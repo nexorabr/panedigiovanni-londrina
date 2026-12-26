@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Pane di Giovanni · Padaria e café em Londrina</title><meta name="description" content="Pães, massas e entradas da Pane di Giovanni, no Jd. Aurora, em Londrina. Monte seu pedido e envie no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,500;0,700;1,500&family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#0c1a2b;--azul:#4fb0f5;--ambar:#f2b45a;--crosta:#a9622a;--creme:#f6ecdb;--tinta:#1a1410;--ff:'Brygada 1918',serif;--fb:'Familjen Grotesk',sans-serif;--m:20px}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font-family:var(--fb);background:var(--creme);color:var(--tinta);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--ff);line-height:1.05;font-weight:700}
+section,footer{padding:64px var(--m)}
+.w{max-width:1120px;margin:0 auto}
+.rot{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;display:block;margin-bottom:14px}
+.bt{display:inline-block;background:var(--ambar);color:var(--tinta);font-weight:700;padding:15px 24px;text-decoration:none;border-radius:4px;border:2px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta)}
+.bt.az{background:var(--azul);border-color:var(--noite);box-shadow:4px 4px 0 #000}
+/* topo */
+.topo{background:var(--noite);color:var(--creme);padding:0}
+.topo .pic{aspect-ratio:3/2;overflow:hidden}
+.topo .pic img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 56px;border-top:5px solid var(--azul)}
+.topo .rot{color:var(--azul)}
+.topo h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.topo h1 em{color:var(--ambar);font-weight:500}
+.topo p{max-width:30em;margin-bottom:26px;color:#e3d8c4}
+.faixa{background:var(--azul);color:var(--noite);padding:26px var(--m);text-align:center}
+.faixa b{font-family:var(--ff);font-size:44px;display:block;line-height:1}
+.faixa span{font-weight:700}
+/* vitrine */
+.vit{background:var(--creme)}
+.vit h2,.gal h2,.ped h2,.rev h2,.hor h2,.duv h2{font-size:clamp(34px,9vw,58px);margin-bottom:12px}
+.vit .intro{max-width:34em;margin-bottom:34px}
+.grid{display:grid;gap:34px}
+.card{background:#fff;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--azul)}
+.card .pic{aspect-ratio:1/1;overflow:hidden;border-bottom:2px solid var(--tinta)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:22px 20px 26px;min-width:0}
+.n{font-family:var(--ff);color:var(--crosta);font-size:20px;font-weight:700}
+.ct h3{font-size:30px;margin:4px 0 8px}
+.ct p{margin-bottom:18px}
+/* casa */
+.casa{background:var(--noite);color:var(--creme);padding:0}
+.casa .pic{aspect-ratio:4/5;overflow:hidden}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa .tx{padding:44px var(--m) 20px}
+.casa .rot{color:var(--azul)}
+.casa h2{font-size:clamp(34px,9vw,58px);margin-bottom:16px}
+.casa p{color:#e3d8c4;margin-bottom:14px}
+.frase{background:var(--noite);color:var(--ambar);padding:30px var(--m) 70px;border-bottom:5px solid var(--azul)}
+.frase p{font-family:var(--ff);font-style:italic;font-size:clamp(28px,7.5vw,48px);line-height:1.15;max-width:18em}
+/* galeria */
+.gal{background:var(--creme)}
+.gg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.g{overflow:hidden;aspect-ratio:1/1;border:2px solid var(--tinta)}
+.g img{width:100%;height:100%;object-fit:cover}
+.g1,.g4{aspect-ratio:4/5}.g2,.g7{aspect-ratio:1/1}
+/* pedido */
+.ped{background:var(--azul);color:var(--noite)}
+.ped form{background:var(--creme);border:2px solid var(--noite);box-shadow:8px 8px 0 var(--noite);padding:26px 20px;margin-top:24px;max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:18px;min-width:0}
+legend{font-family:var(--ff);font-size:24px;font-weight:700;margin-bottom:12px}
+fieldset label{display:block;padding:13px 14px;border:2px solid var(--noite);margin-bottom:8px;background:#fff;cursor:pointer}
+fieldset input{margin-right:10px;accent-color:var(--noite)}
+fieldset label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--ambar);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:13px;border:2px solid var(--noite);font:inherit;margin:6px 0 16px;background:#fff}
+[data-msg]{background:#fff;border-left:5px solid var(--azul);padding:12px 14px;margin-bottom:18px;font-size:15px}
+/* duvidas */
+.duv{background:var(--creme)}
+details{border-top:2px solid var(--tinta);padding:18px 0}
+details:last-of-type{border-bottom:2px solid var(--tinta)}
+summary{font-family:var(--ff);font-weight:700;font-size:22px;cursor:pointer}
+details p{margin-top:10px;max-width:36em}
+/* reviews */
+.rev{background:var(--noite);color:var(--creme)}
+.rev .rot{color:var(--azul)}
+.rvs{display:grid;gap:18px;margin-top:26px}
+.rv{border:2px solid var(--azul);padding:22px 20px}
+.st{color:var(--ambar);font-size:22px;letter-spacing:3px;margin-bottom:8px}
+blockquote{font-size:17px;margin-bottom:12px}
+figcaption{color:var(--azul);font-weight:700;font-size:15px}
+/* horario */
+.hor{background:var(--creme)}
+.hr{margin:22px 0;max-width:520px}
+.hr div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px solid var(--tinta)}
+.hr .f{color:var(--crosta)}
+.end{margin-bottom:24px}
+footer{background:var(--tinta);color:#d9ccb4;font-size:15px;padding-bottom:110px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .bt{display:block}
+@media(min-width:860px){
+section,footer{padding:96px 40px}
+.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}
+.topo .pic{order:2;aspect-ratio:auto;height:100%}
+.topo .tx{padding:90px 50px 90px max(40px,calc((100vw - 1120px)/2));border:0;border-right:5px solid var(--azul);align-self:center}
+.grid{grid-template-columns:1fr 1fr;gap:44px}
+.card:nth-child(5){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.card:nth-child(5) .pic{aspect-ratio:auto;border:0;border-right:2px solid var(--tinta)}
+.casa{display:grid;grid-template-columns:1fr 1fr}.casa .pic{aspect-ratio:auto;min-height:620px}
+.casa .tx{padding:90px 50px;align-self:center}
+.gg{grid-template-columns:repeat(4,1fr)}
+.rvs{grid-template-columns:1fr 1fr}
+.fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="topo"><div class="pic"><img src="img/topo.jpg" alt="Pães recheados de chocolate sobre a tábua" data-abre="0"></div>
+<div class="tx"><span class="rot" data-abre="1">Padaria e café · Londrina</span><h1 data-abre="2">Pane di <em>Giovanni</em></h1>
+<p data-abre="3">Pão recheado, pães da casa, entrada e massa no prato. Escolha o que quer e peça pelo WhatsApp.</p>
+<div data-abre="4"><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa"><b>4,8</b><span>nota no Google · 338 avaliações</span></div>
+<section class="vit"><div class="w"><span class="rot" style="color:var(--crosta)">A vitrine</span><h2>O que tem na casa</h2><p class="intro">Toque em pedir e a mensagem já sai pronta no WhatsApp. Os valores a gente passa na conversa.</p><div class="grid"><article class="card" data-entra="sobe"><div class="pic" ><img src="img/pao.jpg" alt="Pão recheado de chocolate" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Pão recheado de chocolate</h3><p>Massa dourada com recheio de chocolate no meio.</p><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20p%C3%A3o%20recheado%20de%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/paes.jpg" alt="Pães da casa" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Pães da casa</h3><p>Pães de crosta dourada, lado a lado na tábua.</p><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20p%C3%A3es.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/brust.jpg" alt="Pão com queijo gratinado" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Pão com queijo gratinado</h3><p>Queijo derretido e ervas por cima, servido na cestinha.</p><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20p%C3%A3o%20com%20queijo%20gratinado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/toast.jpg" alt="Entrada no prato" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Entrada no prato</h3><p>Pão torrado com folhas e fruta por cima, servido no prato.</p><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20entrada%20no%20prato.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic" ><img src="img/massa.jpg" alt="Massa no prato" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Massa no prato</h3><p>Massa em tiras largas com molho, servida em prato fundo.</p><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20massa.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="pic" data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Fachada da Pane di Giovanni à noite, com luzinhas e mesas na calçada" loading="lazy"></div></div>
+<div class="tx"><span class="rot">A casa</span><h2>Mesas na calçada, luz de varal</h2><p>A Pane di Giovanni fica na R. Fermino Barbosa, 185, no Jd. Aurora, em Londrina. À noite o letreiro azul acende e as mesas ao ar livre ganham as luzinhas.</p><p>Quem já foi fala do atendimento e do dono, o Giovanni, sempre por perto.</p></div></section>
+<div class="frase"><p data-palavras>Comida autoral, feita com gosto e carinho.</p></div>
+<section class="gal"><div class="w"><span class="rot" style="color:var(--crosta)">Galeria</span><h2>Um olhar mais de perto</h2><div class="gg"><div class="g g0"><img src="img/paes3.jpg" alt="" loading="lazy"></div><div class="g g1"><img src="img/bolo.jpg" alt="" loading="lazy"></div><div class="g g2"><img src="img/drink.jpg" alt="" loading="lazy"></div><div class="g g3"><img src="img/mesas.jpg" alt="" loading="lazy"></div><div class="g g4"><img src="img/cane.jpg" alt="" loading="lazy"></div><div class="g g5"><img src="img/massa2.jpg" alt="" loading="lazy"></div><div class="g g6"><img src="img/paes2.jpg" alt="" loading="lazy"></div><div class="g g7"><img src="img/pao.jpg" alt="" loading="lazy"></div></div></div></section>
+<section class="ped"><div class="w"><span class="rot">Monte o pedido</span><h2>O que vai hoje?</h2><p>Marque o que quer. A mensagem se escreve sozinha.</p>
+<form data-pedido="5543991533870" data-oi="Oi, Pane di Giovanni! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Escolha</legend><label><input type="checkbox" value="pão recheado de chocolate" checked>Pão recheado de chocolate</label><label><input type="checkbox" value="pães">Pães</label><label><input type="checkbox" value="pão com queijo gratinado">Pão com queijo gratinado</label><label><input type="checkbox" value="entrada no prato">Entrada no prato</label><label><input type="checkbox" value="massa">Massa</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Pane di Giovanni! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt az" href="https://wa.me/5543991533870" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><span class="rot" style="color:var(--crosta)">Dúvidas</span><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens no formulário acima e toque em enviar. A conversa abre no WhatsApp com tudo escrito.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que dias e horários vocês abrem?</summary><p>De quarta a domingo, das 7h30 às 19h. Segunda e terça a casa fica fechada.</p></details>
+<details><summary>Onde fica?</summary><p>R. Fermino Barbosa, 185 - Sala 2, 3 - Jd. Aurora, Londrina - PR.</p></details></div></section>
+<section class="rev"><div class="w"><span class="rot">No Google</span><h2>Quem deu 5 estrelas</h2><div class="rvs"><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Simplesmente delicioso<br>Atendimento excelente, todos atenciosos<br>E a comida nem se fala, tudo que já provei amei 😍<br>Recomendo super!</blockquote><figcaption>Gisele H. · no Google</figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Uma das melhores experiências que já tive! Ambiente lindo, pessoas atenciosas e queridas, e a comida, sem palavras! Preço justo, tudo muito bem feito e delicioso! Amei! ♥️</blockquote><figcaption>Amanda M. · no Google</figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Amei! Pedi o menu do Londrina Coffee. Melhor buraco quente que já comi na vida! O pão é delicioso, tempero da carne incrível! Peçam a pimenta da casa pra acompanhar. Ambiente acolhedor, música de qualidade e funcionários muito atenciosos.</blockquote><figcaption>Claudia B. · no Google</figcaption></figure><figure class="rv"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Lugar extremamente bom atendimento impecável. E o Giovanni é uma figura, um show de personalidade, que reflete na comida. Comidas genuinamente autorais, feitas com gosto e carinho que se demonstram em cada ingrediente.<br>Iluminação agradável e opções ao ar livre igualmente iluminadas,  bom pra fumantes. :)</blockquote><figcaption>Leandro M. · no Google</figcaption></figure></div></div></section>
+<section class="hor"><div class="w"><span class="rot" style="color:var(--crosta)">Horário e endereço</span><h2>Venha tomar um café</h2>
+<div class="hr"><div><span>Segunda</span><span class="f">Fechado</span></div><div><span>Terça</span><span class="f">Fechado</span></div><div><span>Quarta a domingo</span><span>07:30 – 19:00</span></div></div>
+<p class="end">R. Fermino Barbosa, 185 - Sala 2, 3<br>Jd. Aurora, Londrina - PR, 86047-480<br>Telefone: (43) 99153-3870</p>
+<a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Pane di Giovanni · Londrina, PR</footer>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5543991533870?text=Oi%2C%20Pane%20di%20Giovanni%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
